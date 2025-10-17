@@ -1,0 +1,282 @@
+<!--- index.html--> 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>AMAflix</title>
+</head>
+<body>
+    <main class="main">
+  <header class="head">
+  <div class="head-container">
+    <div class="logo">
+      <img src="/images/logo.png" alt="">
+      <h1>AMAflix</h1>
+    </div>
+
+    <ul class="nav">
+      <li><a href="#" data-page="home">Главная</a></li>
+      <li><a href="#" data-page="about">О нашем сайте</a></li>
+      <li><a href="#" data-page="collections">Подборки</a></li>
+      <li><a href="#" data-page="contacts">Контакты</a></li>
+    </ul>
+  </div>
+</header>
+
+
+<section class="banner" id="home">
+    <img src="images/banner.jpg" alt="">
+<h3> Только лучшие <br> фильмы и сериалы</h3>
+</section>
+
+
+
+
+<section class="filter"  id="collections">
+    <div class="filter-title">
+    <img src="/images/video.png" alt="">
+<h1> Подбери идеальный фильм по настроению и жанру</h1>
+</div>
+<div class="boevik">
+  <h2>БОЕВИКИ</h2>
+  <div class="films-container">
+    <button class="scroll-btn left">&#10094;</button>
+
+    <div class="films">
+      <div class="film" data-id="johnwick">
+        <img src="images/johnwick.jpg" >
+        <p class="film-title">Джон Уик (2014)</p>
+        <button class="btn-watch">Смотреть</button>
+      </div>
+ <div class="film" data-id="missionimpossible">
+        <img src="images/missionimpossible.jpg" >
+        <p class="film-title">Миссия невыполнима (1996)</p>
+        <button class="btn-watch">Смотреть</button>
+      </div>
+      <div class="film" data-id="deadpool">
+        <img src="images/deadpool.png">
+        <p class="film-title">Дэдпул (2016)</p>
+        <button class="btn-watch">Смотреть</button>
+      </div>
+
+      <div class="film" data-id="rushhour">
+        <img src="images/rushhour.png">
+        <p class="film-title">Час Пик (1998)</p>
+        <button class="btn-watch">Смотреть</button>
+      </div>
+  <div class="film" data-id="madmax">
+        <img src="images/madmax.jpg" >
+        <p class="film-title">Безумный Макс: Дорога ярости (2015)</p>
+        <button class="btn-watch">Смотреть</button>
+      </div>
+
+    <button class="scroll-btn right">&#10095;</button>
+  </div>
+</div>
+
+
+<div class="drama">
+    <h2>ДРАМЫ</h2>
+<div class="films-container">
+  <button class="scroll-btn left">&#10094;</button>
+
+  <div class="films">
+     <div class="film" data-id="prideandprejudice">
+      <img src="images/prideandprejudice.jpg" >
+      <p class="film-title">Гордость и предубеждение (2005)</p>
+      <button class="btn-watch">Смотреть</button>
+    </div>
+    <div class="film" data-id="fightclub">
+      <img src="images/fightclub.jpg" >
+      <p class="film-title">Бойцовский клуб (1999)</p>
+      <button class="btn-watch">Смотреть</button>
+    </div>
+
+    <div class="film" data-id="thepursuitofhappyness">
+      <img src="images/thepursuitofhappyness.jpg" >
+      <p class="film-title">В погоне за счастьем (2006)</p>
+      <button class="btn-watch">Смотреть</button>
+    </div>
+
+    <div class="film" data-id="titanic">
+      <img src="images/titanic.jpg" >
+      <p class="film-title">Титаник (1997)</p>
+      <button class="btn-watch">Смотреть</button>
+    </div>
+
+    <div class="film" data-id="interstellar">
+      <img src="images/interstellar.jpg" >
+      <p class="film-title">Интерстеллер (2014)</p>
+      <button class="btn-watch">Смотреть</button>
+    </div>
+  </div>
+  <button class="scroll-btn right">&#10095;</button>
+</div>
+</div> 
+
+<div class="netflix">
+  <h2>ПОПУЛЯРНЫЕ СЕРИАЛЫ NETFLIX</h2>
+  <div class="films-container">
+    <button class="scroll-btn left">&#10094;</button>
+    <div class="films">
+      <div class="film" data-id="bridgerton">
+        <img src="images/bridgerton.jpg" >
+        <p class="film-title">Бриджертоны</p>
+        <button class="btn-watch">Смотреть</button>
+      </div>
+  <div class="film" data-id="ginnyandgeorgia">
+        <img src="images/ginnyandgeorgia.jpg">
+        <p class="film-title">Джинни и Джорджия</p>
+        <button class="btn-watch">Смотреть</button>
+      </div>
+      <div class="film" data-id="lacasadepapel">
+        <img src="images/lacasadepapel.jpg" >
+        <p class="film-title">Бумажный дом</p>
+        <button class="btn-watch">Смотреть</button>
+      </div>
+
+      <div class="film" data-id="emilyinparis">
+        <img src="images/emilyinparis.jpg">
+        <p class="film-title">Эмили в Париже</p>
+        <button class="btn-watch">Смотреть</button>
+      </div>
+ <div class="film" data-id="strangerthings">
+        <img src="images/strangerthings.jpg">
+        <p class="film-title">Очень странные дела</p>
+        <button class="btn-watch">Смотреть</button>
+      </div>
+      
+
+      <div class="film" data-id="game">
+        <img src="images/squidgame.jpg" >
+        <p class="film-title">Игра в кальмара</p>
+        <button class="btn-watch">Смотреть</button>
+      </div>
+    </div>
+    <button class="scroll-btn right">&#10095;</button>
+  </div>
+</div>
+
+<div class="doramas">
+  <h2>ДОРАМЫ</h2>
+  <div class="films-container">
+    <button class="scroll-btn left">&#10094;</button>
+    <div class="films">
+      <div class="film" data-id="goblin">
+        <img src="images/goblin.jpg">
+        <p class="film-title">Гоблин (2016)</p>
+        <button class="btn-watch">Смотреть</button>
+      </div>
+      <div class="film" data-id="school2015">
+        <img src="images/school2015.jpg" >
+        <p class="film-title">Школа 2015</p>
+        <button class="btn-watch">Смотреть</button>
+      </div>
+      <div class="film" data-id="catchsonjae">
+        <img src="images/catchsonjae.jpg" >
+        <p class="film-title">Хватай Сончжэ и беги (2024)</p>
+        <button class="btn-watch">Смотреть</button>
+      </div>
+      <div class="film" data-id="potomkisolnca">
+        <img src="images/potomkisolnca.jpg" >
+        <p class="film-title">Потомки солнца (2016)</p>
+        <button class="btn-watch">Смотреть</button>
+      </div>
+      <div class="film" data-id="truebeauty">
+        <img src="images/truebeauty.jpg" >
+        <p class="film-title">Истинная красота (2020)</p>
+        <button class="btn-watch">Смотреть</button>
+      </div>
+      <div class="film" data-id="itaewonclass">
+        <img src="images/itaewonclass.jpg" >
+        <p class="film-title">Итэвон класс (2020)</p>
+        <button class="btn-watch">Смотреть</button>
+      </div>
+    </div>
+    <button class="scroll-btn right">&#10095;</button>
+  </div>
+</div>
+
+<div class="comedy">
+    <h2>КОМЕДИИ</h2>
+<div class="films-container">
+  <button class="scroll-btn left">&#10094;</button>
+
+  <div class="films">
+    <div class="film" data-id="were-the-millers">
+      <img src="images/were-the-millers.jpg" >
+      <p class="film-title">Мы — Миллеры (2013)</p>
+      <button class="btn-watch">Смотреть</button>
+    </div>
+
+    <div class="film" data-id="bridesmaids">
+      <img src="images/bridesmaids.jpg" >
+      <p class="film-title">Подружки невесты (2011)</p>
+      <button class="btn-watch">Смотреть</button>
+    </div>
+
+    <div class="film" data-id="hangover">
+      <img src="images/hangover.jpg" >
+      <p class="film-title">Мальчишник в Вегасе (2009)</p>
+      <button class="btn-watch">Смотреть</button>
+    </div>
+
+    <div class="film" data-id="oneplusone">
+      <img src="images/oneplusone.jpeg" >
+      <p class="film-title">1+1 (2011)</p>
+      <button class="btn-watch">Смотреть</button>
+    </div>
+
+    <div class="film" data-id="superbad">
+      <img src="images/superbad.jpg" >
+      <p class="film-title">Superbad (2007)</p>
+      <button class="btn-watch">Смотреть</button>
+    </div>
+  </div>
+
+  <button class="scroll-btn right">&#10095;</button>
+</div>
+</div> 
+</div>
+
+
+</div>
+</section>
+<section class="about" id="about">
+  <h2>О нашем сайте</h2>
+  <p>Добро пожаловать на AMAflix — место, где кино оживает! Мы создали этот сайт для настоящих любителей фильмов и сериалов, чтобы каждый мог легко найти что-то по своему настроению, жанру или настрою. Здесь собраны как популярные новинки, так и классические хиты, которые стоит посмотреть хотя бы раз в жизни.</p>
+  
+  <p>AMAflix помогает вам сэкономить время: вам не нужно искать по десяткам сайтов — у нас есть удобные подборки, рекомендации от редакции и фильтры по жанрам, годам и рейтингу. Хотите вечер боевиков, комедий или романтики? Всего один клик — и вы уже выбираете идеальный фильм для своего вечера.</p>
+  
+  <p>Мы постоянно обновляем нашу коллекцию и следим за трендами, чтобы вы всегда оставались в курсе новинок кино. С AMAflix просмотр фильмов становится простым, приятным и вдохновляющим опытом для каждого киномана!</p>
+</section>
+
+
+
+<footer class="footer" id="contacts">
+  <div class="footer-container">
+    <div class="footer-contact">
+      <p>Телефон: <a href="tel:+77001234567">+7 700 123 45 67</a></p>
+      <p>Email: <a href="mailto:info@amaflix.com">info@amaflix.com</a></p>
+    </div>
+    
+    <div class="footer-social">
+      <a href="#" target="_blank"><img src="/images/instagram.png" alt="Instagram"></a>
+      <a href="#" target="_blank"><img src="/images/telegram.png" alt="Telegram"></a>
+      <a href="#" target="_blank"><img src="/images/facebook.png" alt="Facebook"></a>
+    </div>
+  </div>
+
+  <p class="footer-copy">&copy; 2025 AMAflix. Все права защищены.</p>
+</footer>
+
+
+
+</main>
+<script src="movies-data.js" defer></script>
+<script src="main.js" defer></script>
+
+</body>
+</html>

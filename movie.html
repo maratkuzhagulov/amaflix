@@ -1,0 +1,41 @@
+<!--- movie.html--> 
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Фильм</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="movies-data.js" defer></script>
+  <script src="movie-page.js" defer></script>
+</head>
+
+
+
+<body>
+    <section class="movie-page">
+  <header class="movie-header">
+    <a href="index.html" class="back-btn">Назад</a>
+    <h1 id="movie-title">Загрузка...</h1>
+  </header>
+
+  <section class="movie-hero">
+    <img id="movie-poster" class="movie-poster" alt="">
+    <div class="movie-info">
+      <p><strong>Год:</strong> <span id="movie-year"></span></p>
+      <p><strong>Жанр:</strong> <span id="movie-genres"></span></p>
+      <p><strong>Рейтинг:</strong> <span id="movie-rating"></span></p>
+      <p id="movie-desc" class="desc"></p>
+    
+    </div>
+  </section>
+
+  <section class="movie-trailer">
+    <h2>Трейлер</h2>
+    <iframe id="movie-trailer-frame" width="100%" height="700" frameborder="0" allowfullscreen></iframe>
+  </section>
+  </section>
+</body>
+</html>
+
